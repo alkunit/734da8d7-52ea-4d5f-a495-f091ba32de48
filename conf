@@ -1,6 +1,6 @@
-# profile-title: GLLSJ6 - 08/12-09:04
+# profile-title: Y5RVFJ - 08/12-09:50
 # profile-update-interval: 3
-# Date/Time: 08/12-09:04 (Moscow)
+# Date/Time: 08/12-09:50 (Moscow)
 # Количество: 150
 # For more info and VPN-configs - visit: www.github.com/alkunit/734da8d7-52ea-4d5f-a495-f091ba32de48
 
@@ -8,10 +8,6 @@ vless://156c8ea5-7001-4fb8-bd37-2e5c0151c0ce@89.223.7.254:8443?security=tls&sni=
 vless://156c8ea5-7001-4fb8-bd37-2e5c0151c0ce@89.223.7.254:8443?security=tls&sni=bellachao.nolags.pw&alpn=http%2F1.1&type=ws&path=%2Fnolags&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://156c8ea5-7001-4fb8-bd37-2e5c0151c0ce@89.223.7.254:8443?security=tls&sni=bellachao.nolags.pw&alpn=http%2F1.1&type=ws&path=%2Fnolags&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://156c8ea5-7001-4fb8-bd37-2e5c0151c0ce@89.223.7.254:8443?security=tls&sni=bellachao.nolags.pw&alpn=http%2F1.1&type=ws&path=%2Fnolags&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
-vless://3b19c8c8-81b9-4b68-8fb5-c7d199b69d02@160.5.218.12:8443?security=tls&sni=vk109-edge.maxleshax.icu&alpn=http%2F1.1&type=ws&host=vk109-edge.maxleshax.icu&path=%2Fedge%2Fv1%2Fconnect&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
-vless://3b19c8c8-81b9-4b68-8fb5-c7d199b69d02@160.5.218.12:8443?security=tls&sni=vk109-edge.maxleshax.icu&alpn=http%2F1.1&type=ws&host=vk109-edge.maxleshax.icu&path=%2Fedge%2Fv1%2Fconnect&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
-vless://3b19c8c8-81b9-4b68-8fb5-c7d199b69d02@160.5.218.12:8443?security=tls&sni=vk109-edge.maxleshax.icu&alpn=http%2F1.1&type=ws&host=vk109-edge.maxleshax.icu&path=%2Fedge%2Fv1%2Fconnect&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
-vless://3b19c8c8-81b9-4b68-8fb5-c7d199b69d02@160.5.218.12:8443?security=tls&sni=vk109-edge.maxleshax.icu&alpn=http%2F1.1&type=ws&host=vk109-edge.maxleshax.icu&path=%2Fedge%2Fv1%2Fconnect&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D
 vless://7b44c8d1-301b-4936-a234-a4d2b798c3a5@185.86.145.55:22449?type=raw&security=reality&sni=eu99.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
 vless://7b44c8d1-301b-4936-a234-a4d2b798c3a5@185.86.145.55:22449?type=raw&security=reality&sni=eu99.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
 vless://7b44c8d1-301b-4936-a234-a4d2b798c3a5@185.86.145.55:22449?type=raw&security=reality&sni=eu99.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
@@ -147,6 +143,7 @@ vless://0b9bcbc1-b289-4a64-86fa-a5b731b65384@usa.vrsvpn.com:444?encryption=none&
 vless://0b9bcbc1-b289-4a64-86fa-a5b731b65384@usa.vrsvpn.com:444?encryption=none&security=reality&type=grpc&sni=web.max.ru&pbk=MF_E-_CYAXdWxC1N_wTkdFyk3K7_1cNqNDPb0vnwl20&sid=8311761729abcdef&serviceName=web.max.ru&mode=gun&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5BSNI-RU%5D%20web.max.ru
 vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&security=reality&sni=yandex.ru&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77&fp=chrome&type=xhttp&path=%2F&host=85.208.69.43&mode=auto#XHTTP%2C%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%5BV.O.I.D%5D
 vless://8cef7621-c6f0-486e-b51d-59c30c5b0b25@95.128.71.79:10444?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ads.x5.ru&fp=safari&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&type=tcp&headerType=none#TCP%2C%20%D0%9F%D1%8F%D1%82%D1%91%D1%80%D0%BE%D1%87%D0%BA%D0%B0%20%5BV.O.I.D%5D
+vless://6a251a93-8eee-43b5-92ed-ecadedcfd0a8@213.165.39.134:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s&sid=6f3332a09b0ab6d1&sni=platform-api.max.ru#TCP, Max [V.O.I.D]
 vless://84124a40-4b02-4762-a3a6-6cf43f297724@kzmain.fgnconnection.life:443?security=reality&type=tcp&flow=xtls-rprx-vision&sni=eh.vk.com&pbk=H46I56wuurV9oQyn2irq5ZleWz_FBpHWmWoqz1Hc-Qc&sid=53c8004fa34e8724#TCP, VK [V.O.I.D]
 vless://b6e5dc56-836f-48c1-9163-b0b0b43b647d@178.172.227.228:10444?encryption=none&security=reality&type=tcp&sni=ads.x5.ru&flow=xtls-rprx-vision&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&fp=edge#TCP%2C%20%D0%9F%D1%8F%D1%82%D1%91%D1%80%D0%BE%D1%87%D0%BA%D0%B0%20%5BV.O.I.D%5D
 vless://596b215c-3743-4893-b24a-4e396c4ab80f@158.160.198.58:443?security=reality&encryption=mlkem768x25519plus.random.0rtt.QTfJnUbk6kpgCG8PVYGWL0dKYXVEm4Oax8_cqtmCjk0&pbk=DQW3GuEvmRgUQnnKdHjSZhgaEDcu_07Ijuqibd72-0I&headerType=none&type=tcp&sni=api-maps.yandex.ru&sid=ca7dd27a72c7c203#TCP%2C%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%D0%9A%D0%B0%D1%80%D1%82%D1%8B%20%5BV.O.I.D%5D
@@ -154,3 +151,6 @@ vless://6d9e8d45-d33f-49c4-9205-c89ee4144cd8@92.242.165.207:7823?security=realit
 vless://c5167719-2b91-478e-a3dc-ffc52910faf8@cdn3.cloud-vk.com:8443?type=tcp&security=reality&sni=id.vk.ru&fp=chrome&flow=xtls-rprx-vision&pbk=vWN_pooUFoy4BkbO0r_SBibQlFSsA9f5wIGgQEfvfEA&sid=a04f384f0af69b46#TCP, VK [V.O.I.D]
 vless://6bb1c2dc-42bd-486c-8156-89cfd9493f22@84.201.145.188:443?security=reality&type=tcp&flow=xtls-rprx-vision&sni=ads.x5.ru&fp=qq&pbk=gNtMcbWBz1AeV6giQ5gPUrKLJPDFJsilotaoYPxr-Bg&sid=a4e0e49255c0#TCP%2C%20%D0%9F%D1%8F%D1%82%D1%91%D1%80%D0%BE%D1%87%D0%BA%D0%B0%20%5BV.O.I.D%5D
 vless://dd618f98-8af3-413b-b4d7-f77afa40365d@188.72.103.3:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=cdncloudtwo.serverstats.ru&mode=auto&security=tls&sni=cdncloudtwo.serverstats.ru&type=xhttp&name=TG%3AYoutubeUnBlockRu#XHTTP, ServerStats [V.O.I.D]
+vless://f09ca6e3-c547-4f91-95f5-77f34c4282ac@109.71.245.99:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=www.yandex.ru&pbk=zICjcFkqI720WzWpHXRLjSFYmcu4Hd0jk1iDEo1nUAU&sid=c27a26812e5d2208&type=tcp&headerType=none#TCP%2C%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%5BV.O.I.D%5D
+vless://cf1a37bc-140b-4a3a-a18c-10c9f87eaad6@51.250.86.102:443?security=reality&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&fp=qq&pbk=FkmYFobwxLMLEktYXywmjthuEYCZggITsxwPNasTKUg&spx=%2F&sid=d17bd238f23fba92#TCP%2C%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%D0%9A%D0%B0%D1%80%D1%82%D1%8B%20%5BV.O.I.D%5D
+vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&security=reality&sid=e6&sni=passport.yandex.ru&type=tcp#Reality%2C%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%5BV.O.I.D%5D
